@@ -8,9 +8,8 @@
    ```bash
    git clone https://github.com/oijwhy/VR.git
    ```
-2. Unity Hub에서 **6000.3.15f1** 버전으로 프로젝트 폴더를 엽니다. 처음 열 때는 패키지를 받느라 시간이 걸릴 수 있습니다.
+2. Unity Hub에서 **6000.3.15f1** 버전으로 프로젝트 폴더를 엽니다.
 3. `Assets/Scenes/StartMenu.unity`를 열고 재생합니다.
-   - Quest에서 실행하려면 **File > Build Profiles**에서 Android로 전환한 뒤 빌드합니다.
 
 ## 씬 구성
 
