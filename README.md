@@ -57,16 +57,16 @@
 | `SimulationModeApplier.cs` | 선택한 모드에 맞춰 `WarningContrast` / `WarningFlicker`를 켜고 끔 |
 | `WarningContrast.cs` | 중심 시야 경고 (Fovea 모드) |
 | `WarningFlicker.cs` | 주변 시야 깜빡임 경고 (Peripheral 모드) |
-| `GunTimeShooter.cs` | 정해진 시간에 총알이나 드론 발사 |
+| `GunTimedShooter.cs` | 정해진 시간에 총알이나 드론 발사 |
 | `Shooter.cs` | 키 입력으로 발사 (테스트용) |
 | `Fire.cs` | 발사체 이동과 일정 시간 뒤 삭제 |
 | `HitDetection.cs` | 플레이어 피격 판정과 화면 붉은 깜빡임 효과 |
 | `PlayerDodge.cs` | 기울이기·뒤로 물러나기 회피 동작 |
 | `ScoreManager.cs` | 피격률과 반응 시간 기록 |
 | `ScoreSceneUI.cs` | 결과 화면 텍스트 표시 |
-| `RestartGame.cs` | 결과 화면에서 시작 메뉴로 이동 |
-| `QuitSimulator.cs` | 시뮬레이션 도중 결과 화면으로 이동 |
-| `triagleMesh.cs` | 경고 표시용 삼각형 메시 생성 |
+| `ScoreSceneToMenu.cs` | 결과 화면에서 시작 메뉴로 이동 |
+| `QuitSimulation.cs` | 시뮬레이션 도중 결과 화면으로 이동 |
+| `triangleMesh.cs` | 경고 표시용 삼각형 메시 생성 |
 
 ## 사용한 외부 에셋
 
