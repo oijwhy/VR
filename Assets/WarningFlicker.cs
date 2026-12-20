@@ -9,7 +9,6 @@ public class WarningFlicker : MonoBehaviour
     public float warningDistance = 5.0f;
 
     [Header("Dodge Confirmation")]
-    [Tooltip("전용 통과/소멸 스크립트에서 ConfirmDodgeSuccess()를 직접 호출하지 않는 경우, 위험 구간 이탈 시 보류된 회피 반응을 확정합니다.")]
     public bool confirmDodgeOnExitWarningZone = true;
 
     [Header("Warning Position (degree)")]
