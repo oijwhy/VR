@@ -64,7 +64,6 @@ public class ScoreManager : MonoBehaviour
         else if (attackType == "drone_right")
             droneRightHits++;
 
-        // 피격된 공격의 반응 시간은 회피 성공 통계에서 제외
         InvalidateDodgeResponse();
         PrintScore();
     }
@@ -95,7 +94,6 @@ public class ScoreManager : MonoBehaviour
         return (float)droneTotalHits / droneTotal * 100f;
     }
 
-    // 위협 경고 시작 시 호출 (드론/HUD 스크립트에서 연결)
     public void StartResponseTimer()
     {
         if (isDodgeTimerRunning) return;
@@ -106,7 +104,6 @@ public class ScoreManager : MonoBehaviour
         pendingResponseTime = 0f;
     }
 
-    // 회피 버튼 입력 시 호출 (PlayerDodge에서 연결)
     public void RegisterDodgeResponse()
     {
         if (!isDodgeTimerRunning || hasPendingDodgeResponse) return;
@@ -116,7 +113,6 @@ public class ScoreManager : MonoBehaviour
         isDodgeTimerRunning = false;
     }
 
-    // 회피 성공 판정 시 호출 (투사체/드론 통과 또는 소멸 스크립트에서 연결)
     public void ConfirmDodgeSuccess()
     {
         if (!hasPendingDodgeResponse) return;
@@ -132,7 +128,6 @@ public class ScoreManager : MonoBehaviour
         ClearDodgeResponseState();
     }
 
-    // 피격 또는 회피 실패 시 보류 반응 시간 폐기
     public void InvalidateDodgeResponse()
     {
         ClearDodgeResponseState();
