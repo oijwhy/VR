@@ -1,5 +1,4 @@
 using System.Runtime.CompilerServices;
-using UnityEditor;
 using UnityEngine;
 
 public class Shooter : MonoBehaviour
