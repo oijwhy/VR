@@ -9,7 +9,7 @@ public class WarningFlicker : MonoBehaviour
     public float warningDistance = 5.0f;
 
     [Header("Dodge Confirmation")]
-    [Tooltip("Àü¿ë Åë°ú/¼Ò¸ê ½ºÅ©¸³Æ®¿¡¼­ ConfirmDodgeSuccess()¸¦ Á÷Á¢ È£ÃâÇÏÁö ¾Ê´Â °æ¿ì, À§Çè ±¸°£ ÀÌÅ» ½Ã º¸·ùµÈ È¸ÇÇ ¹İÀÀÀ» È®Á¤ÇÕ´Ï´Ù.")]
+    [Tooltip("ì „ìš© í†µê³¼/ì†Œë©¸ ìŠ¤í¬ë¦½íŠ¸ì—ì„œ ConfirmDodgeSuccess()ë¥¼ ì§ì ‘ í˜¸ì¶œí•˜ì§€ ì•ŠëŠ” ê²½ìš°, ìœ„í—˜ êµ¬ê°„ ì´íƒˆ ì‹œ ë³´ë¥˜ëœ íšŒí”¼ ë°˜ì‘ì„ í™•ì •í•©ë‹ˆë‹¤.")]
     public bool confirmDodgeOnExitWarningZone = true;
 
     [Header("Warning Position (degree)")]
@@ -165,7 +165,7 @@ public class WarningFlicker : MonoBehaviour
             if (!rend.enabled)
                 rend.enabled = true;
 
-            // 4Hz ÁÖ±âÀÇ À§»ó(0.0 ~ 1.0)À» °è»êÇØ ON / OFF »ç°¢ÆÄ »ı¼º
+            // 4Hz ì£¼ê¸°
             float phase = (Time.time * blinkFrequency) % 1f;
             currentAlpha = (phase < dutyCycle) ? maxFlashAlpha : 0f;
             SetMaterialAlpha(mat, currentAlpha);
