@@ -23,7 +23,6 @@ public class SimulationModeApplier : MonoBehaviour
             enableFlicker = true;
             enableContrast = false;
         }
-        // GameMode.Practice일 때는 둘 다 false 유지
 
         if (flicker != null)
             flicker.enabled = enableFlicker;
